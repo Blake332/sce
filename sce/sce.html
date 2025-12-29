@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Celebration Layout</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #000;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+/* Main container */
+.container {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+/* Left & Right videos */
+.side-video {
+  width: 30%;
+  height: 80vh;
+  object-fit: cover;
+  border-radius: 20px;
+  filter: drop-shadow(0 0 20px #00ffcc);
+}
+
+/* Center image */
+.center-image {
+  width: 30%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 25px;
+  box-shadow:
+    0 0 25px rgba(255, 215, 0, 0.8),
+    0 0 60px rgba(255, 170, 0, 0.6);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- 🎥 Left video -->
+  <video class="side-video" autoplay muted loop playsinline>
+    <source src="scev.mp4" type="video/mp4">
+  </video>
+
+  <!-- 🖼️ Center image -->
+  <img src="center-image.png" alt="Center Image" class="center-image">
+
+  <!-- 🎥 Right video -->
+  <video class="side-video" autoplay muted loop playsinline>
+    <source src="scev.mp4" type="video/mp4">
+  </video>
+
+</div>
+
+</body>
+</html>
